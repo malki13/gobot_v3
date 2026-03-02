@@ -1,0 +1,10 @@
+quart
+quart-cors
+python-dotenv
+psycopg2-binary
+asyncpg
+aiohttp
+APScheduler
+pytz
+SQLAlchemy
+hypercorn
